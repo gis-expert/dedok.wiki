@@ -1,4 +1,6 @@
 
+[**Домашняя страница**](https://github.com/gis-expert/dedok/wiki)
+
 [**О курсах**](./%D0%9E-%D0%BA%D1%83%D1%80%D1%81%D0%B0%D1%85)
 
 [**О проекте (стартапе) Anthill**](https://github.com/gis-expert/anthill/wiki)
