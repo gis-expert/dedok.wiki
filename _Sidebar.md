@@ -1,15 +1,13 @@
 
-[Домашняя страница](https://github.com/gis-expert/dedok/wiki)
+[**Стартовая страница**](https://github.com/gis-expert/dedok/wiki)
 
-[О курсах](./%D0%9E-%D0%BA%D1%83%D1%80%D1%81%D0%B0%D1%85)
+[**О курсах**](./%D0%9E-%D0%BA%D1%83%D1%80%D1%81%D0%B0%D1%85)
 
-[О проекте (стартапе) Anthill](https://github.com/gis-expert/anthill/wiki)
+[**О проекте (стартапе) Anthill**](https://github.com/gis-expert/anthill/wiki)
 
 ***
-<details><summary>Этап 1. Азубка программирования</summary>
-
-  <details><summary>Теория</summary>
-  
+1. **Азубка программирования**
+  - Теория:
     - [1. Введение в программирование. Как компьютер выполняет код?](./1.-Intro-to-programming)
     - [2. Переменные, оператор присваивания, математические операторы](./2.-Variables-assigment-operator.-Mathematical-operators)
     - [3. Типы данных](./3.-Data-types)
@@ -24,11 +22,7 @@
     - [12. Область видимости и время жизни переменной](./12.-Scope-and-lifetime-of-a-variable)
     - [13. Отладка кода js в браузере](./13.-Debuh-code-in-browser)
     - [14. Приоритеты в разработке](./14.-Development-priorities)
-
-  </details>
-
-  <details><summary>Практика</summary>
-
+  - Практика
     - [1. Реализовать функцию isEqual()](./1.-is-equal)
     - [2. Реализовать функцию `isNotEqual()`](./2.-is-not-equal)
     - [3. Реализовать функцию isMore()](./3.-is-more)
@@ -42,43 +36,16 @@
     - [11. Пора показать свой код](./11.-show-your-code)
     - [12. Реализовать функцию indexOf()](./12.-index-of)
 
-  </details>
-
-  <details><summary>Дополнительно</summary>
-
-    - [Правила по практической части](./Abc-js-rules)
-    - [Псевдокод](./Pseudocode)
-
-  </details>
-
-</details>
+***
+2. **Основы структур данных и алгоритмов**
+  - Теория:
+    - Не реализовано
+  - Практика
+    - Не реализовано
 
 ***
-<details><summary>Этап 2. Основы структур данных и алгоритмов</summary>
-  <details><summary>Теория</summary>
-
+3.**Основы объектно-ориентированного программирования**
+  - Теория:
     - Не реализовано
-
-  </details>
-
-  <details><summary>Практика</summary>
-
+  - Практика
     - Не реализовано
-
-  </details>
-</details>
-
-***
-<details><summary>Этап 3. Основы объектно-ориентированного программирования</summary>
-  <details><summary>Теория</summary>
-
-    - Не реализовано
-
-  </details>
-
-  <details><summary>Практика</summary>
-
-    - Не реализовано
-
-  </details>
-</details>
