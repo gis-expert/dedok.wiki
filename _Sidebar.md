@@ -5,8 +5,10 @@
 
 [О проекте (стартапе) Anthill](https://github.com/gis-expert/anthill/wiki)
 
+***
 <details><summary>Этап 1. Азубка программирования</summary>
-  - <details><summary>Теория</summary>
+
+  <details><summary>Теория</summary>
     - [1. Введение в программирование. Как компьютер выполняет код?](./1.-Intro-to-programming)
     - [2. Переменные, оператор присваивания, математические операторы](./2.-Variables-assigment-operator.-Mathematical-operators)
     - [3. Типы данных](./3.-Data-types)
@@ -23,7 +25,7 @@
     - [14. Приоритеты в разработке](./14.-Development-priorities)
   </details>
 
-  - <details><summary>Практика</summary>
+  <details><summary>Практика</summary>
     - [1. Реализовать функцию isEqual()](./1.-is-equal)
     - [2. Реализовать функцию `isNotEqual()`](./2.-is-not-equal)
     - [3. Реализовать функцию isMore()](./3.-is-more)
@@ -38,28 +40,31 @@
     - [12. Реализовать функцию indexOf()](./12.-index-of)
   </details>
 
-  - <details><summary>Дополнительно</summary>
+  <details><summary>Дополнительно</summary>
     - [Правила по практической части](./Abc-js-rules)
     - [Псевдокод](./Pseudocode)
   </details>
+
 </details>
 
+***
 <details><summary>Этап 2. Основы структур данных и алгоритмов</summary>
-  - <details><summary>Теория</summary>
+  <details><summary>Теория</summary>
     - Не реализовано
   </details>
 
-  - <details><summary>Практика</summary>
+  <details><summary>Практика</summary>
     - Не реализовано
   </details>
 </details>
 
+***
 <details><summary>Этап 3. Основы объектно-ориентированного программирования</summary>
-  - <details><summary>Теория</summary>
+  <details><summary>Теория</summary>
     - Не реализовано
   </details>
 
-  - <details><summary>Практика</summary>
+  <details><summary>Практика</summary>
     - Не реализовано
   </details>
 </details>
