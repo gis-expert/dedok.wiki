@@ -5,7 +5,7 @@
 
 [**О проекте (стартапе) Anthill**](https://github.com/gis-expert/anthill/wiki)
 
-<details><summary>[**Этап 1. Азубка программирования**](./%D0%90%D0%B7%D0%B1%D1%83%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)</summary>
+<details><summary>**Этап 1. Азубка программирования**</summary>
   <details><summary>Теория</summary>
     [1. Введение в программирование. Как компьютер выполняет код?](./1.-Intro-to-programming)
     [2. Переменные, оператор присваивания, математические операторы](./2.-Variables-assigment-operator.-Mathematical-operators)
@@ -45,7 +45,7 @@
 
 </details>
 
-<details><summary>[**Этап 2. Основы структур данных и алгоритмов**]()</summary>
+<details><summary>**Этап 2. Основы структур данных и алгоритмов**</summary>
   <details><summary>Теория</summary>
   </details>
 
@@ -54,7 +54,7 @@
 
 </details>
 
-<details><summary>[**Этап 3. Основы объектно-ориентированного программирования**]()</summary>
+<details><summary>**Этап 3. Основы объектно-ориентированного программирования**</summary>
   <details><summary>Теория</summary>
   </details>
 
