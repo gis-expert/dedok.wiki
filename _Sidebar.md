@@ -2,6 +2,8 @@
 
 [**О проекте (стартапе) Anthill**](https://github.com/gis-expert/anthill/wiki)
 
+[**Страница установки**](./installers)
+
 ***
 
 **Уроки по этапам**
