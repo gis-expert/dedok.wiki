@@ -34,7 +34,7 @@
 6. [Реализовать функцию isLessOrEqual()](./6.-is-less-or-equal)
     1. [6.1. Учимся совместной разработке используя github](./6.1-git-hub-and-code-review)
 7. [Реализовать функцию reverse()](./7.-reverse)
-8. [Реализовать функцию parseInteger()](./8.-parse-integer)
+8. [Реализовать функции isInteger(), isFloat()](./8.-is-integer-and-is-float)
 9. [Реализовать функцию repeat()](./9.-repeat)
 10. [Реализовать функцию substring()](./10.-substring)
 11. [Пора показать свой код](./11.-show-your-code)
