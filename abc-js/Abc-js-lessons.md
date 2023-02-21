@@ -43,6 +43,7 @@
 14. [Реализовать функцию replace()](./14.-replace)
 15. [Реализовать функцию pad()](./15.-pad)
 16. [Реализовать функцию includes()](./16.-includes)
-17. [Реализовать функцию endsWith()](./17.-ends-with)
+17. [Реализовать функции startsWith(), endsWith()](./17.-starts-ends-with)
+18. [Реализовать функции upperCase(), lowerCase()](./18.-upper-lower-case)
 
 **Цель 3. Практика, часть 2. Пишем простой редактор html**
